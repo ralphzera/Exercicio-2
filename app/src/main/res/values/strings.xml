@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Exercicio 2</string>
+    <string name="rboadulto">Adulto</string>
+    <string name="rboinfantil">Infantil</string>
+    <string name="rbopeso">Peso</string>
+    <string name="altura">Altura</string>
+    <string name="imc">Calcular IMC</string>
+</resources>

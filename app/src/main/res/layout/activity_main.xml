@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingBottom="40dp"
+    android:background="@drawable/imcmobileamarelo"
+    tools:context=".MainActivity">
+
+
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginBottom="5dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginTop="400dp"
+        app:cardElevation="8dp"
+        app:cardCornerRadius="8dp">
+
+
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_weight="1"
+                    android:padding="16dp">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/txtPeso"
+                        android:textColor="@color/darkgreen"
+                        android:layout_gravity="center"
+                        android:text="@string/rbopeso">
+
+
+                    </TextView>
+                    <EditText
+                        android:layout_width="match_parent"
+                        android:layout_height="80dp"
+                        android:id="@+id/EditPeso"
+                        android:hint="Kg"
+                        android:textSize="26sp"
+                        android:inputType="number"
+                        android:layout_marginEnd="6dp"
+                        android:textAlignment="center"
+                        android:textColor="@color/darkgreen"
+
+                        >
+
+                    </EditText>
+
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_weight="1"
+                    android:padding="16dp">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/txtAltura"
+                        android:textColor="@color/darkgreen"
+                        android:layout_gravity="center"
+                        android:text="@string/altura">
+
+                    </TextView>
+                    <EditText
+                        android:layout_width="match_parent"
+                        android:layout_height="80dp"
+                        android:id="@+id/EditAltura"
+                        android:hint="m"
+                        android:inputType="numberDecimal"
+                        android:textSize="26sp"
+                        android:layout_marginEnd="6dp"
+                        android:textAlignment="center"
+                        android:textColor="@color/darkgreen">
+
+                    </EditText>
+
+                </LinearLayout>
+
+
+            </LinearLayout>
+
+
+    </androidx.cardview.widget.CardView>
+    <Button
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:id="@+id/btCalc"
+        android:layout_marginTop="20dp"
+        android:text="@string/imc"
+        android:textSize="16sp"
+        android:layout_gravity="center"
+        android:drawableLeft="@drawable/icpersonn"
+
+        >
+
+    </Button>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/txtResultado"
+        android:text="RESULTADO"
+        android:textSize="20sp"
+        android:textColor="@color/lightgreen"
+        android:layout_gravity="center"
+        android:layout_marginTop="10dp"
+        />
+</LinearLayout>
